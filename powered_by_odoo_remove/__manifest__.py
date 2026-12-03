@@ -22,7 +22,7 @@
 #############################################################################
 {
     'name': 'Remove Powered by Odoo',
-    'version': '19.0.1.0.1',
+    'version': '20.0.1.0.1',
     'summary': """Remove Powered by Odoo from Login, Portal and Brand Promotion from website footer. 
     Remove Odoo branding from the footer of portal pages. Connect with your software 
     """,
