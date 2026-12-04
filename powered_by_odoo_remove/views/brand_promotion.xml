@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Copyright © 2025 TugIT. All rights reserved. -->
 <odoo>
-    <template id="remove_brand_promotion" inherit_id="web.brand_promotion">
+    <!-- High priority: apply after every other view extending web.brand_promotion
+         (website replaces its inner t-call), whatever the install order. -->
+    <template id="remove_brand_promotion" inherit_id="web.brand_promotion" priority="99">
         <xpath expr="//div[contains(@class, 'o_brand_promotion')]" position="replace"/>
     </template>
 </odoo>
