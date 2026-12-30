@@ -17,6 +17,16 @@ Three template changes and no Python code. Each one replaces Odoo's block with n
 
 After an Odoo update a template can have moved. The module then fails to update with "cannot be located in parent view": correct the `xpath` in `views/`.
 
+## Change list
+
+Newest version first. Versions that start with 19 are from before the move to Odoo 20.
+
+| Version | Date | What changed |
+|---|---|---|
+| 20.0.1.0.1 | 2026-12-04 | Moved to Odoo 20, no change in behaviour recorded. |
+| 19.0.1.0.1 | 2026-11-19 | Portal sidebar: find the Powered by line by its odoo.com link, not the English text. |
+| 19.0.1.0.0 | 2025-12-27 | First version: no Powered by Odoo line. |
+
 ## Reference
 
 "Called by" is found by reading the code of all our modules, not Odoo's. A question mark: several models have a function with this name and the code does not show which one is meant.
